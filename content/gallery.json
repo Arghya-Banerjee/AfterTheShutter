@@ -1,0 +1,98 @@
+[
+  {
+    "id": "img_001",
+    "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+    "alt": "Mountain peaks emerging through clouds at sunrise",
+    "caption": "Dawn breaks over the mountain range",
+    "width": 1200,
+    "height": 800,
+    "tags": ["mountains", "sunrise", "landscape"],
+    "featured": true,
+    "order": 1,
+    "dateAdded": "2026-10-15"
+  },
+  {
+    "id": "img_002",
+    "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200",
+    "alt": "Sunlight filtering through dense forest canopy",
+    "caption": "Light through the canopy",
+    "width": 1200,
+    "height": 1600,
+    "tags": ["forest", "light", "nature"],
+    "featured": true,
+    "order": 2,
+    "dateAdded": "2026-10-12"
+  },
+  {
+    "id": "img_003",
+    "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200",
+    "alt": "Misty valley with rolling green hills",
+    "caption": "Valley of mist",
+    "width": 1200,
+    "height": 675,
+    "tags": ["valley", "mist", "landscape"],
+    "featured": false,
+    "order": 3,
+    "dateAdded": "2026-10-10"
+  },
+  {
+    "id": "img_004",
+    "src": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200",
+    "alt": "Golden sunbeams illuminating a mountain landscape",
+    "caption": "Golden hour in the mountains",
+    "width": 1200,
+    "height": 800,
+    "tags": ["mountains", "golden-hour", "landscape"],
+    "featured": true,
+    "order": 4,
+    "dateAdded": "2026-10-08"
+  },
+  {
+    "id": "img_005",
+    "src": "https://images.unsplash.com/photo-1518173946687-a243f1e3ba78?w=1200",
+    "alt": "Serene lake reflecting autumn trees",
+    "caption": "Autumn reflections",
+    "width": 1200,
+    "height": 1500,
+    "tags": ["lake", "autumn", "reflection"],
+    "featured": false,
+    "order": 5,
+    "dateAdded": "2026-10-05"
+  },
+  {
+    "id": "img_006",
+    "src": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200",
+    "alt": "Wildflower meadow with distant mountains",
+    "caption": "Where wildflowers bloom",
+    "width": 1200,
+    "height": 800,
+    "tags": ["flowers", "meadow", "landscape"],
+    "featured": false,
+    "order": 6,
+    "dateAdded": "2026-10-03"
+  },
+  {
+    "id": "img_007",
+    "src": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
+    "alt": "Starry night sky over a dark silhouette of mountains",
+    "caption": "Under the stars",
+    "width": 1200,
+    "height": 1800,
+    "tags": ["stars", "night", "mountains"],
+    "featured": true,
+    "order": 7,
+    "dateAdded": "2026-09-28"
+  },
+  {
+    "id": "img_008",
+    "src": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=1200",
+    "alt": "Waterfall cascading through lush green forest",
+    "caption": "Hidden waterfall",
+    "width": 1200,
+    "height": 1600,
+    "tags": ["waterfall", "forest", "nature"],
+    "featured": false,
+    "order": 8,
+    "dateAdded": "2026-09-25"
+  }
+]
